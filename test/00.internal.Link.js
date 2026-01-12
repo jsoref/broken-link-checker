@@ -4,7 +4,7 @@ import {expect} from "chai";
 import isString from "is-string";
 import Link, {BROKEN_REASON, EXCLUDED_REASON, HTML_ATTR_NAME, HTML_ATTRS, HTML_BASE_HREF, HTML_INDEX, HTML_LOCATION, HTML_OFFSET_INDEX, HTML_SELECTOR, HTML_TAG, HTML_TAG_NAME, HTML_TEXT, HTTP_RESPONSE, HTTP_RESPONSE_WAS_CACHED, IS_BROKEN, IS_INTERNAL, IS_SAME_PAGE, ORIGINAL_URL, REBASED_BASE_URL, REBASED_URL, REDIRECTED_URL, RESOLVED_BASE_URL, RESOLVED_URL, WAS_EXCLUDED} from "../lib/internal/Link.js";
 import {simplifyLink} from "./helpers/index.js";
-import URL_TESTS from "./fixtures-json/Link.json";
+import URL_TESTS from "./fixtures-json/Link.json" with { type: "json" };
 
 
 
