@@ -2,7 +2,7 @@ import basicAuthHeader from "basic-auth-header";
 import {createDeflate, createGzip} from "zlib";
 import {createReadStream} from "fs";
 import escapeStringRegexp from "escape-string-regexp";
-import {fixturePath} from "./fixture";
+import {fixturePath} from "./fixture.js";
 import {GET, HEAD} from "http-methods-constants";
 import nock from "nock";
 

@@ -1,4 +1,4 @@
-import TAGS from "../../lib/internal/tags";
+import TAGS from "../../lib/internal/tags.js";
 import voidElements from "void-elements";
 
 

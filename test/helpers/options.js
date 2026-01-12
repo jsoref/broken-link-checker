@@ -1,6 +1,6 @@
-import appDefaultOptions from "../../lib/internal/defaultOptions";
+import appDefaultOptions from "../../lib/internal/defaultOptions.js";
 import deepFreeze from "deep-freeze-node";
-import parseOptions from "../../lib/internal/parseOptions";
+import parseOptions from "../../lib/internal/parseOptions.js";
 
 
 

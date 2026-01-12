@@ -3,11 +3,11 @@ import chaiAsPromised from "chai-as-promised";
 import chaiSubset from "chai-subset";
 import chaiThings from "chai-things";
 
-export * from "./fixture";
-export * from "./options";
+export * from "./fixture.js";
+export * from "./options.js";
 
 // @todo https://github.com/tc39/proposal-export-default-from
-export {default as tagsString} from "./tagsString";
+export {default as tagsString} from "./tagsString.js";
 
 export
 {
@@ -16,7 +16,7 @@ export
 	startDead as startDeadServer,
 	startDead as startDeadServers,
 	stop as stopServers
-} from "./server";
+} from "./server.js";
 
 
 

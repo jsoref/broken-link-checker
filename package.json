@@ -83,7 +83,7 @@
     "lint:fix": "npm run lint -- --fix",
     "posttest": "c8 report --reporter=text-summary --reporter=html",
     "prepublishOnly": "npm test && npm run build",
-    "test": "c8 --exclude=scripts/ mocha test/ --bail --check-leaks --require=scripts/register-babel",
+    "test": "c8 --exclude=scripts/ mocha test/ --bail --check-leaks --require=scripts/register-babel.js",
     "test:watch": "npm test -- --watch --watch-extensions=js,json"
   },
   "files": [
